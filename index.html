@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arcline - Architecture & Interior Design</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header & Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <i class="fas fa-building"></i>
+                <span class="brand-name">Arcline</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link admin-login-btn" href="admin-login.html">
+                            <i class="fas fa-user-shield"></i> Admin
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto text-center">
+                        <h1 class="hero-title" data-aos="fade-up">Arcline Architecture</h1>
+                        <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="100">Innovative Architecture for Modern Living</p>
+                        <a href="#projects" class="btn btn-primary btn-lg hero-btn" data-aos="fade-up" data-aos-delay="200">
+                            View Our Projects
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&auto=format&fit=crop" alt="About Us" class="img-fluid rounded shadow">
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="about-content">
+                        <h2 class="section-title">About Our Office</h2>
+                        <div class="title-divider"></div>
+                        <p class="about-text">
+                            Arcline is a leading architecture and interior design firm dedicated to creating innovative, 
+                            sustainable, and timeless spaces. With a team of passionate architects and designers, we transform 
+                            visions into reality, blending functionality with aesthetic excellence.
+                        </p>
+                        <p class="about-text">
+                            Our commitment to quality, attention to detail, and client satisfaction has made us a trusted 
+                            partner for residential, commercial, and landscape design projects across the region.
+                        </p>
+                        
+                        <!-- Counter Stats -->
+                        <div class="row mt-4">
+                            <div class="col-md-4 col-sm-6 mb-3">
+                                <div class="counter-box">
+                                    <h3 class="counter" data-target="15">0</h3>
+                                    <p class="counter-label">Years Experience</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 col-sm-6 mb-3">
+                                <div class="counter-box">
+                                    <h3 class="counter" data-target="250">0</h3>
+                                    <p class="counter-label">Completed Projects</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 col-sm-6 mb-3">
+                                <div class="counter-box">
+                                    <h3 class="counter" data-target="180">0</h3>
+                                    <p class="counter-label">Happy Clients</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="section-title">Our Services</h2>
+                <div class="title-divider mx-auto"></div>
+                <p class="section-subtitle">Comprehensive design solutions tailored to your needs</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="0">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-drafting-compass"></i>
+                        </div>
+                        <h4 class="service-title">Architectural Design</h4>
+                        <p class="service-description">
+                            Creating innovative and functional architectural designs that blend aesthetics with sustainability.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-couch"></i>
+                        </div>
+                        <h4 class="service-title">Interior Design</h4>
+                        <p class="service-description">
+                            Transforming interior spaces with elegant and personalized design solutions for every style.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-hard-hat"></i>
+                        </div>
+                        <h4 class="service-title">Supervision</h4>
+                        <p class="service-description">
+                            Professional project supervision ensuring quality execution and adherence to design vision.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-tree"></i>
+                        </div>
+                        <h4 class="service-title">Landscape Design</h4>
+                        <p class="service-description">
+                            Creating harmonious outdoor spaces that complement architectural design and enhance living.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="section-title">Our Projects</h2>
+                <div class="title-divider mx-auto"></div>
+                <p class="section-subtitle">Explore our portfolio of stunning architectural creations</p>
+            </div>
+            
+            <!-- Filter Buttons -->
+            <div class="text-center mb-4" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="residential">Residential</button>
+                <button class="filter-btn" data-filter="commercial">Commercial</button>
+                <button class="filter-btn" data-filter="interior">Interior</button>
+            </div>
+            
+            <!-- Projects Grid -->
+            <div class="row g-4" id="projectsGrid">
+                <div class="col-lg-4 col-md-6 project-item residential" data-aos="fade-up" data-aos-delay="0">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&auto=format&fit=crop" alt="Modern Villa" class="img-fluid">
+                            <div class="project-overlay">
+                                <button class="btn-view-project" data-bs-toggle="modal" data-bs-target="#projectModal1">
+                                    View Details
+                                </button>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h5 class="project-name">Modern Villa</h5>
+                            <p class="project-category">Residential</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 project-item commercial" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&auto=format&fit=crop" alt="Corporate Office" class="img-fluid">
+                            <div class="project-overlay">
+                                <button class="btn-view-project" data-bs-toggle="modal" data-bs-target="#projectModal2">
+                                    View Details
+                                </button>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h5 class="project-name">Corporate Office</h5>
+                            <p class="project-category">Commercial</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 project-item interior" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?w=800&auto=format&fit=crop" alt="Luxury Apartment" class="img-fluid">
+                            <div class="project-overlay">
+                                <button class="btn-view-project" data-bs-toggle="modal" data-bs-target="#projectModal3">
+                                    View Details
+                                </button>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h5 class="project-name">Luxury Apartment</h5>
+                            <p class="project-category">Interior</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 project-item residential" data-aos="fade-up" data-aos-delay="0">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&auto=format&fit=crop" alt="Contemporary House" class="img-fluid">
+                            <div class="project-overlay">
+                                <button class="btn-view-project" data-bs-toggle="modal" data-bs-target="#projectModal4">
+                                    View Details
+                                </button>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h5 class="project-name">Contemporary House</h5>
+                            <p class="project-category">Residential</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 project-item commercial" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=800&auto=format&fit=crop" alt="Shopping Complex" class="img-fluid">
+                            <div class="project-overlay">
+                                <button class="btn-view-project" data-bs-toggle="modal" data-bs-target="#projectModal5">
+                                    View Details
+                                </button>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h5 class="project-name">Shopping Complex</h5>
+                            <p class="project-category">Commercial</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 project-item interior" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop" alt="Restaurant Interior" class="img-fluid">
+                            <div class="project-overlay">
+                                <button class="btn-view-project" data-bs-toggle="modal" data-bs-target="#projectModal6">
+                                    View Details
+                                </button>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h5 class="project-name">Restaurant Interior</h5>
+                            <p class="project-category">Interior</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="title-divider mx-auto"></div>
+                <p class="section-subtitle">Let's discuss your next project</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="contact-form-wrapper">
+                        <form id="contactForm" class="contact-form">
+                            <div class="mb-3">
+                                <input type="text" class="form-control" id="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="mb-3">
+                                <input type="email" class="form-control" id="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="mb-3">
+                                <input type="tel" class="form-control" id="phone" placeholder="Your Phone">
+                            </div>
+                            <div class="mb-3">
+                                <textarea class="form-control" id="message" rows="5" placeholder="Your Message" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-lg w-100">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="contact-info-wrapper">
+                        <div class="contact-info-item mb-4">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h5>Address</h5>
+                                <p>123 Architecture Street, Design City, DC 12345</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item mb-4">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h5>Phone</h5>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item mb-4">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h5>Email</h5>
+                                <p>info@arcline.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="social-links">
+                            <h5 class="mb-3">Follow Us</h5>
+                            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        </div>
+                        
+                        <!-- Google Map -->
+                        <div class="map-container mt-4">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509374!2d144.95373631531654!3d-37.81720997975171!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad65d4c2b349649%3A0xb6899234e561db11!2sEnvato!5e0!3m2!1sen!2s!4v1510986823840" 
+                                    width="100%" 
+                                    height="250" 
+                                    style="border:0;" 
+                                    allowfullscreen="" 
+                                    loading="lazy">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-3">
+                    <h5 class="footer-title">
+                        <i class="fas fa-building"></i> Arcline
+                    </h5>
+                    <p class="footer-text">Creating innovative and sustainable architectural designs for modern living.</p>
+                </div>
+                <div class="col-lg-4 mb-3">
+                    <h5 class="footer-title">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-3">
+                    <h5 class="footer-title">Contact Info</h5>
+                    <p class="footer-text">
+                        <i class="fas fa-phone"></i> +1 (555) 123-4567<br>
+                        <i class="fas fa-envelope"></i> info@arcline.com<br>
+                        <i class="fas fa-map-marker-alt"></i> 123 Architecture Street
+                    </p>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="text-center">
+                <p class="copyright">&copy; 2025 Arcline Architecture. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Modals -->
+    <div class="modal fade" id="projectModal1" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Modern Villa</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&auto=format&fit=crop" alt="Modern Villa" class="img-fluid mb-3">
+                    <h6>Project Details</h6>
+                    <p><strong>Category:</strong> Residential</p>
+                    <p><strong>Location:</strong> Beverly Hills, California</p>
+                    <p><strong>Year:</strong> 2024</p>
+                    <p><strong>Area:</strong> 5,500 sq ft</p>
+                    <p class="mt-3">
+                        A stunning modern villa featuring clean lines, expansive glass walls, and sustainable design elements. 
+                        This project showcases our commitment to blending luxury with environmental consciousness.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="projectModal2" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Corporate Office</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&auto=format&fit=crop" alt="Corporate Office" class="img-fluid mb-3">
+                    <h6>Project Details</h6>
+                    <p><strong>Category:</strong> Commercial</p>
+                    <p><strong>Location:</strong> Downtown Manhattan, NY</p>
+                    <p><strong>Year:</strong> 2023</p>
+                    <p><strong>Area:</strong> 25,000 sq ft</p>
+                    <p class="mt-3">
+                        A sophisticated corporate headquarters designed to inspire innovation and collaboration. 
+                        Features include open-plan workspaces, state-of-the-art meeting rooms, and sustainable building practices.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="projectModal3" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Luxury Apartment</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?w=800&auto=format&fit=crop" alt="Luxury Apartment" class="img-fluid mb-3">
+                    <h6>Project Details</h6>
+                    <p><strong>Category:</strong> Interior</p>
+                    <p><strong>Location:</strong> Miami Beach, Florida</p>
+                    <p><strong>Year:</strong> 2024</p>
+                    <p><strong>Area:</strong> 3,200 sq ft</p>
+                    <p class="mt-3">
+                        An exquisite interior design project featuring contemporary furnishings, custom lighting, 
+                        and a sophisticated color palette that creates an atmosphere of refined elegance.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="projectModal4" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Contemporary House</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&auto=format&fit=crop" alt="Contemporary House" class="img-fluid mb-3">
+                    <h6>Project Details</h6>
+                    <p><strong>Category:</strong> Residential</p>
+                    <p><strong>Location:</strong> Austin, Texas</p>
+                    <p><strong>Year:</strong> 2023</p>
+                    <p><strong>Area:</strong> 4,200 sq ft</p>
+                    <p class="mt-3">
+                        A beautiful contemporary home that seamlessly integrates indoor and outdoor living spaces, 
+                        featuring sustainable materials and energy-efficient systems.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="projectModal5" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Shopping Complex</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=800&auto=format&fit=crop" alt="Shopping Complex" class="img-fluid mb-3">
+                    <h6>Project Details</h6>
+                    <p><strong>Category:</strong> Commercial</p>
+                    <p><strong>Location:</strong> Los Angeles, California</p>
+                    <p><strong>Year:</strong> 2023</p>
+                    <p><strong>Area:</strong> 80,000 sq ft</p>
+                    <p class="mt-3">
+                        A modern retail complex designed to provide an engaging shopping experience with natural lighting, 
+                        efficient circulation, and sustainable building practices.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="projectModal6" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Restaurant Interior</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="images/project6.jpg" alt="Restaurant Interior" class="img-fluid mb-3">
+                    <h6>Project Details</h6>
+                    <p><strong>Category:</strong> Interior</p>
+                    <p><strong>Location:</strong> Chicago, Illinois</p>
+                    <p><strong>Year:</strong> 2024</p>
+                    <p><strong>Area:</strong> 2,800 sq ft</p>
+                    <p class="mt-3">
+                        An upscale restaurant interior featuring warm ambient lighting, elegant furnishings, 
+                        and a carefully curated design that enhances the dining experience.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>

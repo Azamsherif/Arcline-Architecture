@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة التحكم - إدارة الموقع</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/admin-style.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <i class="fas fa-building"></i>
+            <h3>Arcline Admin</h3>
+        </div>
+        
+        <ul class="sidebar-menu">
+            <li class="menu-item active" data-page="dashboard">
+                <i class="fas fa-chart-line"></i>
+                <span>لوحة التحكم</span>
+            </li>
+            <li class="menu-item" data-page="projects">
+                <i class="fas fa-folder-open"></i>
+                <span>إدارة المشاريع</span>
+            </li>
+            <li class="menu-item" data-page="content">
+                <i class="fas fa-edit"></i>
+                <span>تحرير المحتوى</span>
+            </li>
+            <li class="menu-item" data-page="services">
+                <i class="fas fa-briefcase"></i>
+                <span>إدارة الخدمات</span>
+            </li>
+            <li class="menu-item" data-page="messages">
+                <i class="fas fa-envelope"></i>
+                <span>الرسائل</span>
+                <span class="badge">3</span>
+            </li>
+        </ul>
+        
+        <div class="sidebar-footer">
+            <button class="btn-logout" id="logoutBtn">
+                <i class="fas fa-sign-out-alt"></i>
+                <span>تسجيل الخروج</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Top Bar -->
+        <div class="topbar">
+            <button class="toggle-sidebar" id="toggleSidebar">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <h2 class="page-title" id="pageTitle">لوحة التحكم</h2>
+            
+            <div class="user-info">
+                <span class="user-name" id="userName">Admin</span>
+                <div class="user-avatar">
+                    <i class="fas fa-user-shield"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dashboard Page -->
+        <div class="page-content active" id="dashboardPage">
+            <div class="row g-4 mb-4">
+                <div class="col-md-3">
+                    <div class="stats-card">
+                        <div class="stats-icon blue">
+                            <i class="fas fa-folder"></i>
+                        </div>
+                        <div class="stats-info">
+                            <h3 id="totalProjects">6</h3>
+                            <p>إجمالي المشاريع</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-3">
+                    <div class="stats-card">
+                        <div class="stats-icon green">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <div class="stats-info">
+                            <h3 id="totalServices">0</h3>
+                            <p>الخدمات</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-3">
+                    <div class="stats-card">
+                        <div class="stats-icon orange">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="stats-info">
+                            <h3 id="totalMessages">0</h3>
+                            <p>الرسائل</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-3">
+                    <div class="stats-card">
+                        <div class="stats-icon purple">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <div class="stats-info">
+                            <h3 id="totalVisits">0</h3>
+                            <p>الزيارات</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-12">
+                    <div class="content-card">
+                        <h4>مرحباً بك في لوحة التحكم</h4>
+                        <p>من هنا يمكنك إدارة جميع محتويات الموقع بسهولة</p>
+                        <a href="index.html" target="_blank" class="btn btn-primary">
+                            <i class="fas fa-external-link-alt ms-2"></i>
+                            عرض الموقع
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Projects Management Page -->
+        <div class="page-content" id="projectsPage">
+            <div class="content-header mb-4">
+                <h3>إدارة المشاريع</h3>
+                <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#addProjectModal">
+                    <i class="fas fa-plus ms-2"></i>
+                    إضافة مشروع جديد
+                </button>
+            </div>
+
+            <!-- Info Alert -->
+            <div class="alert alert-info" style="background: linear-gradient(135deg, #e3f2fd 0%, #fff9e7 100%); border: 2px solid #c9a961; border-radius: 10px; padding: 20px; margin-bottom: 25px;">
+                <div style="display: flex; align-items: start; gap: 15px;">
+                    <i class="fas fa-info-circle" style="font-size: 1.5rem; color: #1e3a5f; margin-top: 3px;"></i>
+                    <div>
+                        <h5 style="color: #1e3a5f; margin-bottom: 10px; font-weight: 700;">
+                            <i class="fas fa-magic ms-2"></i>
+                            المشاريع تظهر تلقائياً على الموقع!
+                        </h5>
+                        <p style="margin: 0; color: #555; line-height: 1.8;">
+                            ✅ عند إضافة مشروع جديد، سيظهر <strong>فوراً</strong> على الموقع الرئيسي<br>
+                            ✅ سيظهر في القسم المناسب: <span style="color: #27ae60; font-weight: 600;">Residential</span> / <span style="color: #e67e22; font-weight: 600;">Commercial</span> / <span style="color: #9b59b6; font-weight: 600;">Interior</span><br>
+                            ✅ الزوار يمكنهم الفلترة ومشاهدة المشاريع حسب التصنيف<br>
+                            ✅ عند حذف مشروع، يُحذف من الموقع تلقائياً
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>الصورة</th>
+                            <th>اسم المشروع</th>
+                            <th>التصنيف</th>
+                            <th>الموقع</th>
+                            <th>السنة</th>
+                            <th>الإجراءات</th>
+                        </tr>
+                    </thead>
+                    <tbody id="projectsTableBody">
+                        <!-- Projects will be loaded here -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Content Management Page -->
+        <div class="page-content" id="contentPage">
+            <div class="content-header mb-4">
+                <h3>تحرير محتوى الموقع</h3>
+            </div>
+
+            <!-- Info Alert -->
+            <div class="alert alert-info" style="background: linear-gradient(135deg, #e3f2fd 0%, #fff3e0 100%); border: 2px solid #2196F3; border-radius: 10px; padding: 20px; margin-bottom: 25px;">
+                <div style="display: flex; align-items: start; gap: 15px;">
+                    <i class="fas fa-info-circle" style="font-size: 1.5rem; color: #2196F3; margin-top: 3px;"></i>
+                    <div>
+                        <h5 style="color: #2196F3; margin-bottom: 10px; font-weight: 700;">
+                            <i class="fas fa-edit ms-2"></i>
+                            التعديلات تظهر تلقائياً على الموقع!
+                        </h5>
+                        <p style="margin: 0; color: #555; line-height: 1.8;">
+                            ✅ جميع التغييرات التي تقوم بها هنا ستظهر <strong>فوراً</strong> على الموقع الرئيسي<br>
+                            ✅ قسم Hero: العنوان الرئيسي والعنوان الفرعي<br>
+                            ✅ قسم About: النص التعريفي والإحصائيات<br>
+                            ✅ بمجرد الحفظ، قم بتحديث الموقع (F5) لمشاهدة التغييرات
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <h5>قسم Hero (الصفحة الرئيسية)</h5>
+                <div class="mb-3">
+                    <label class="form-label">العنوان الرئيسي</label>
+                    <input type="text" class="form-control" id="heroTitle" placeholder="Arcline Architecture">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">العنوان الفرعي</label>
+                    <input type="text" class="form-control" id="heroSubtitle" placeholder="Innovative Architecture for Modern Living">
+                </div>
+                <button class="btn btn-success" onclick="saveHeroContent()">
+                    <i class="fas fa-save ms-2"></i>
+                    حفظ تغييرات Hero
+                </button>
+            </div>
+
+            <div class="content-card mt-4">
+                <h5>قسم من نحن (About)</h5>
+                <div class="mb-3">
+                    <label class="form-label">النص التعريفي</label>
+                    <textarea class="form-control" id="aboutText" rows="5" placeholder="اكتب نبذة عن الشركة..."></textarea>
+                </div>
+                <button class="btn btn-success" onclick="saveAboutContent()">
+                    <i class="fas fa-save ms-2"></i>
+                    حفظ نص About
+                </button>
+            </div>
+
+            <div class="content-card mt-4">
+                <h5>الإحصائيات (Counters)</h5>
+                <div class="row">
+                    <div class="col-md-4 mb-3">
+                        <label class="form-label">سنوات الخبرة</label>
+                        <input type="number" class="form-control" id="yearsExperience" placeholder="15">
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <label class="form-label">المشاريع المكتملة</label>
+                        <input type="number" class="form-control" id="completedProjectsCount" placeholder="250">
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <label class="form-label">العملاء السعداء</label>
+                        <input type="number" class="form-control" id="happyClientsCount" placeholder="180">
+                    </div>
+                </div>
+                <button class="btn btn-success" onclick="saveCounters()">
+                    <i class="fas fa-save ms-2"></i>
+                    حفظ الإحصائيات
+                </button>
+            </div>
+        </div>
+
+        <!-- Services Management Page -->
+        <div class="page-content" id="servicesPage">
+            <div class="content-header mb-4">
+                <h3>إدارة الخدمات</h3>
+                <button class="btn btn-primary" onclick="addService()">
+                    <i class="fas fa-plus ms-2"></i>
+                    إضافة خدمة جديدة
+                </button>
+            </div>
+
+            <!-- Info Alert -->
+            <div class="alert alert-success" style="background: linear-gradient(135deg, #d4edda 0%, #f0f9ff 100%); border: 2px solid #27ae60; border-radius: 10px; padding: 20px; margin-bottom: 25px;">
+                <div style="display: flex; align-items: start; gap: 15px;">
+                    <i class="fas fa-check-circle" style="font-size: 1.5rem; color: #27ae60; margin-top: 3px;"></i>
+                    <div>
+                        <h5 style="color: #27ae60; margin-bottom: 10px; font-weight: 700;">
+                            <i class="fas fa-sync-alt ms-2"></i>
+                            الخدمات تتحدث تلقائياً على الموقع!
+                        </h5>
+                        <p style="margin: 0; color: #555; line-height: 1.8;">
+                            ✅ عند إضافة خدمة جديدة، تظهر <strong>فوراً</strong> في قسم Services على الموقع<br>
+                            ✅ عند تعديل خدمة، يتم التحديث تلقائياً على الموقع الرئيسي<br>
+                            ✅ عند حذف خدمة، تُحذف من الموقع تلقائياً<br>
+                            ✅ الزوار يشاهدون التحديثات مباشرة
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row" id="servicesGrid">
+                <!-- Services will be loaded here -->
+            </div>
+        </div>
+
+        <!-- Messages Page -->
+        <div class="page-content" id="messagesPage">
+            <div class="content-header mb-4">
+                <h3>رسائل العملاء</h3>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>الاسم</th>
+                            <th>البريد الإلكتروني</th>
+                            <th>الهاتف</th>
+                            <th>الرسالة</th>
+                            <th>التاريخ</th>
+                            <th>الإجراءات</th>
+                        </tr>
+                    </thead>
+                    <tbody id="messagesTableBody">
+                        <!-- Messages will be loaded here -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Add Project Modal -->
+    <div class="modal fade" id="addProjectModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">إضافة مشروع جديد</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="addProjectForm">
+                        <div class="mb-3">
+                            <label class="form-label">اسم المشروع</label>
+                            <input type="text" class="form-control" id="projectName" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">التصنيف</label>
+                            <select class="form-control" id="projectCategory" required>
+                                <option value="residential">سكني</option>
+                                <option value="commercial">تجاري</option>
+                                <option value="interior">ديكور داخلي</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">الموقع</label>
+                            <input type="text" class="form-control" id="projectLocation" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">السنة</label>
+                            <input type="number" class="form-control" id="projectYear" value="2024" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">المساحة</label>
+                            <input type="text" class="form-control" id="projectArea" placeholder="مثال: 5,500 sq ft">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">الوصف</label>
+                            <textarea class="form-control" id="projectDescription" rows="4" required></textarea>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">صورة المشروع</label>
+                            <input type="file" class="form-control" id="projectImage" accept="image/*">
+                            <div id="imagePreview" class="mt-3"></div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">إلغاء</button>
+                    <button type="button" class="btn btn-primary" onclick="saveProject()">
+                        <i class="fas fa-save ms-2"></i>
+                        حفظ المشروع
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Admin JS -->
+    <script src="js/admin-script.js"></script>
+</body>
+</html>
